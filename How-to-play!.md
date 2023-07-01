@@ -12,6 +12,8 @@ After a card has been generated, the players must be assigned to a team if they 
 The game can be started using:
 `/bingo start`
 
+During the game, each team shares a virtual backpack that can be accessed using: `/bp`
+
 When a team completes a row / column / diagonal, the game ends. To get back to the lobby, an operator must use:
 `/bingo stop`
 
